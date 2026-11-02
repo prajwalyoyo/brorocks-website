@@ -1,112 +1,108 @@
-// === NAVBAR SCROLL ===
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 40) {
-        navbar.classList.add('scrolled');
-    } else {
-        navbar.classList.remove('scrolled');
+/* ==========================================================================
+   BroRocks Studio — Interactive Behaviors
+   Tactile feedback, debate preview cycling, navigation interactions.
+   ========================================================================== */
+
+document.addEventListener('DOMContentLoaded', () => {
+    // === NAVBAR SCROLL STATE ===
+    const navbar = document.getElementById('navbar');
+    const updateNavbar = () => {
+        if (!navbar) return;
+        if (window.scrollY > 20) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    };
+    window.addEventListener('scroll', updateNavbar, { passive: true });
+    updateNavbar();
+
+    // === MOBILE NAVIGATION DRAWER ===
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    if (hamburger && navLinks) {
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+            const isOpen = navLinks.classList.contains('open');
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                hamburger.setAttribute('aria-expanded', 'false');
+            });
+        });
     }
-});
 
-// === HAMBURGER MENU ===
-const hamburger = document.getElementById('hamburger');
-const navLinks = document.getElementById('nav-links');
+    // === ACTIVE NAV LINK HIGHLIGHT ===
+    const sections = document.querySelectorAll('section[id]');
+    const navItems = document.querySelectorAll('.nav-links a');
 
-hamburger.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
-});
+    const updateActiveNav = () => {
+        let currentSectionId = '';
+        const scrollPosition = window.scrollY + 120;
 
-// Close menu on link click
-navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => navLinks.classList.remove('open'));
-});
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.offsetHeight;
+            if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                currentSectionId = section.getAttribute('id');
+            }
+        });
 
-// === SCROLL REVEAL ===
-const revealElements = document.querySelectorAll('.app-card, .app-featured, .pillar, .value-item, .open-role, .contact-card, .studio-inner, .careers-inner');
+        navItems.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${currentSectionId}`) {
+                link.classList.add('active');
+            }
+        });
+    };
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
 
-revealElements.forEach(el => el.classList.add('reveal'));
+    // === LIVE DEBATE PREVIEW ROTATION ===
+    const titleA = document.getElementById('preview-title-a');
+    const pctA = document.getElementById('preview-pct-a');
+    const titleB = document.getElementById('preview-title-b');
+    const pctB = document.getElementById('preview-pct-b');
+    const optA = document.getElementById('preview-opt-a');
+    const optB = document.getElementById('preview-opt-b');
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-        if (entry.isIntersecting) {
+    if (titleA && titleB && pctA && pctB && optA && optB) {
+        const debateSets = [
+            { a: 'Coffee', aPct: '63%', b: 'Tea', bPct: '37%', active: 'a' },
+            { a: 'Dark Mode', aPct: '88%', b: 'Light Mode', bPct: '12%', active: 'a' },
+            { a: 'Console', aPct: '46%', b: 'PC Master Race', bPct: '54%', active: 'b' },
+            { a: 'Headphones', aPct: '79%', b: 'Speakers', bPct: '21%', active: 'a' },
+            { a: 'Native Apps', aPct: '82%', b: 'Web Wrappers', bPct: '18%', active: 'a' },
+        ];
+
+        let currentIndex = 0;
+
+        setInterval(() => {
+            currentIndex = (currentIndex + 1) % debateSets.length;
+            const item = debateSets[currentIndex];
+
+            // Smooth cross-fade transition
+            [titleA, pctA, titleB, pctB].forEach(el => el.style.opacity = '0.3');
+
             setTimeout(() => {
-                entry.target.classList.add('visible');
-            }, 80);
-            observer.unobserve(entry.target);
-        }
-    });
-}, { threshold: 0.1 });
+                titleA.textContent = item.a;
+                pctA.textContent = item.aPct;
+                titleB.textContent = item.b;
+                pctB.textContent = item.bPct;
 
-revealElements.forEach(el => observer.observe(el));
+                if (item.active === 'a') {
+                    optA.classList.add('option-active');
+                    optB.classList.remove('option-active');
+                } else {
+                    optA.classList.remove('option-active');
+                    optB.classList.add('option-active');
+                }
 
-// === COUNTER ANIMATION ===
-function animateCounter(el) {
-    const target = parseInt(el.dataset.target, 10);
-    const duration = 1200;
-    const start = performance.now();
-
-    function update(now) {
-        const elapsed = now - start;
-        const progress = Math.min(elapsed / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        el.textContent = Math.round(eased * target);
-        if (progress < 1) requestAnimationFrame(update);
+                [titleA, pctA, titleB, pctB].forEach(el => el.style.opacity = '1');
+            }, 180);
+        }, 3600);
     }
-    requestAnimationFrame(update);
-}
-
-const counters = document.querySelectorAll('.stat-num');
-const counterObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            animateCounter(entry.target);
-            counterObserver.unobserve(entry.target);
-        }
-    });
-}, { threshold: 0.5 });
-
-counters.forEach(c => counterObserver.observe(c));
-
-// === SMOOTH ACTIVE NAV HIGHLIGHT ===
-const sections = document.querySelectorAll('section[id]');
-const links = document.querySelectorAll('.nav-links a');
-
-window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(sec => {
-        const top = sec.offsetTop - 120;
-        if (window.scrollY >= top) current = sec.getAttribute('id');
-    });
-    links.forEach(link => {
-        link.style.color = '';
-        if (link.getAttribute('href') === `#${current}`) {
-            link.style.color = 'var(--text)';
-        }
-    });
 });
-
-// === PHONE MOCKUP ANIMATION ===
-const topOption = document.querySelector('.top-option');
-const botOption = document.querySelector('.bot-option');
-const topPct = document.querySelector('.top-option .pct');
-const botPct = document.querySelector('.bot-option .pct');
-
-if (topOption && botOption) {
-    const debates = [
-        { a: 'Coffee ☕', aPct: '63%', b: '🍵 Tea', bPct: '37%' },
-        { a: 'Nike 👟', aPct: '71%', b: '🏃 Adidas', bPct: '29%' },
-        { a: 'Pizza 🍕', aPct: '55%', b: '🍔 Burger', bPct: '45%' },
-        { a: 'Movies 🎬', aPct: '48%', b: '🎮 Gaming', bPct: '52%' },
-    ];
-    let idx = 0;
-
-    function cycleDebate() {
-        idx = (idx + 1) % debates.length;
-        const d = debates[idx];
-        topOption.querySelector('span:first-child').textContent = d.a;
-        topPct.textContent = d.aPct;
-        botOption.querySelector('span:first-child').textContent = d.b;
-        botPct.textContent = d.bPct;
-    }
-    setInterval(cycleDebate, 2500);
-}

@@ -4,71 +4,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BroRocks | Apps That Hit Different</title>
+    <title>BroRocks Studio — Independent Mobile Apps & Games</title>
     <meta name="description"
-        content="BroRocks is an indie app studio crafting the digital artifacts of the next generation. High energy, low friction, pure vibes.">
+        content="BroRocks is an independent mobile app studio building snappy social games and tactile digital utilities.">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAV -->
+    <!-- NAVBAR -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">Bro<span>Rocks</span></a>
+            <a href="#" class="logo">
+                <div class="logo-mark">B</div>
+                BroRocks
+                <span class="nav-meta-tag">STUDIO</span>
+            </a>
             <ul class="nav-links" id="nav-links">
-                <li><a href="#apps">Apps</a></li>
-                <li><a href="#studio">Studios</a></li>
-                <li><a href="#careers">Careers</a></li>
+                <li><a href="#apps">Games & Apps</a></li>
+                <li><a href="#studio">Engineering</a></li>
+                <li><a href="#careers">Collaboration</a></li>
                 <li><a href="#about">About</a></li>
             </ul>
-            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+            <div class="nav-cta">
+                <a href="#apps" class="btn btn-secondary btn-sm">Explore catalog</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
         </div>
     </nav>
 
     <!-- HERO -->
     <section class="hero" id="home">
-        <div class="hero-bg-grid"></div>
-        <div class="glow glow-1"></div>
-        <div class="glow glow-2"></div>
-        <div class="hero-content">
-            <div class="badge">🔥 Indie App Studio</div>
-            <h1 class="hero-title">Apps That Hit<br><span class="gradient-text">Different.</span></h1>
-            <p class="hero-subtitle">We're not just making software. We're crafting the digital artifacts of the next
-                generation. High energy, low friction, pure vibes.</p>
-            <div class="hero-cta">
-                <a href="#apps" class="btn btn-primary">See Our Apps</a>
-                <a href="#about" class="btn btn-ghost">About BroRocks</a>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-status-bar">
+                        <span class="status-dot"></span>
+                        <span class="mono-meta">STUDIO / REV.26</span>
+                        <span class="mono-meta">● ACTIVE</span>
+                    </div>
+                    <h1 class="hero-title">Snappy games and social experiments.</h1>
+                    <p class="hero-subtitle">
+                        BroRocks is an independent studio crafting focused mobile experiences with instant tactile feedback. Built for fast sessions with zero friction.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#apps" class="btn btn-primary">See our games</a>
+                        <a href="#studio" class="btn btn-secondary">How we build</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">1</span>
+                            <span class="stat-lbl">Live on Play Store</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">2</span>
+                            <span class="stat-lbl">In production</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">4.8<span class="accent">★</span></span>
+                            <span class="stat-lbl">Store rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tactile Hardware Preview -->
+                <div class="hero-visual">
+                    <div class="device-chassis">
+                        <div class="device-header">
+                            <span class="device-meta">BR-DEV // CHASSIS-01</span>
+                            <span class="device-meta">LIVE PREVIEW</span>
+                        </div>
+                        <div class="device-screen">
+                            <div class="screen-card-header">
+                                <span class="screen-pill">THIS OR THAT</span>
+                                <span class="mono-meta" style="color: var(--text-muted);">POLL #4821</span>
+                            </div>
+                            <div class="debate-box">
+                                <div class="debate-option option-active" id="preview-opt-a">
+                                    <div class="option-meta">
+                                        <span class="option-name" id="preview-title-a">Coffee</span>
+                                        <span class="option-stat">Morning ritual</span>
+                                    </div>
+                                    <span class="option-pct" id="preview-pct-a">63%</span>
+                                </div>
+                                <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                                    <span class="mono-meta" style="color: var(--text-muted); font-size: 10px;">— VS —</span>
+                                </div>
+                                <div class="debate-option" id="preview-opt-b">
+                                    <div class="option-meta">
+                                        <span class="option-name" id="preview-title-b">Tea</span>
+                                        <span class="option-stat">Evening calm</span>
+                                    </div>
+                                    <span class="option-pct" id="preview-pct-b">37%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="device-footer">
+                            <span class="device-meta">VOTES: 14,290</span>
+                            <span class="device-meta">REALTIME SYNC</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-num" data-target="3">0</span>+
-                    <span class="stat-label">Live Apps</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat">
-                    <span class="stat-num" data-target="10">0</span>K+
-                    <span class="stat-label">Downloads</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat">
-                    <span class="stat-num" data-target="5">0</span>★
-                    <span class="stat-label">Avg Rating</span>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-line"></div>
-            <span>Scroll</span>
         </div>
     </section>
 
@@ -76,164 +126,224 @@
     <section class="apps-section" id="apps">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">The Lineup</span>
-                <h2>Our Apps</h2>
-                <p>Each app is built to be fast, fun, and unforgettable.</p>
+                <span class="section-tag">CATALOG</span>
+                <h2>Released Games & In-Flight Projects</h2>
+                <p>Every title is built with a singular mechanical focus, crisp performance, and clear feedback loops.</p>
             </div>
 
-            <!-- Featured App -->
-            <div class="app-featured" id="thisorthat">
-                <div class="app-featured-content">
-                    <div class="app-badge featured-badge">⭐ Featured App</div>
-                    <div class="app-icon-large" style="background: linear-gradient(135deg, #ff6b6b, #ff8e53);">
-                        <span>⚡</span>
+            <!-- Featured App: This Or That -->
+            <div class="app-featured-card" id="thisorthat">
+                <div class="app-featured-info">
+                    <div class="app-badge-row">
+                        <span class="tag-badge featured">Flagship release</span>
+                        <span class="tag-badge">Android</span>
+                        <span class="tag-badge">Social Casual</span>
                     </div>
-                    <h3>This Or That</h3>
-                    <p>The ultimate social dilemma game. Pit your favorite things against each other and see how the
-                        world votes. Create debates, vote on options, and watch real-time results unfold. A fresh new
-                        debate every swipe.</p>
-                    <div class="app-tags">
-                        <span class="tag">Social</span>
-                        <span class="tag">Gaming</span>
-                        <span class="tag">Android</span>
+                    <div class="app-title-group">
+                        <div class="app-icon-frame">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m13 2-2 10h5L11 22l2-10H8z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>This Or That</h3>
+                            <span class="mono-meta" style="color: var(--text-muted);">Version 1.2.4 · Production</span>
+                        </div>
+                    </div>
+                    <p class="app-desc">
+                        The binary community dilemma game. Vote on daily head-to-head showdowns, compare your instincts against worldwide player votes, and submit community debates in seconds.
+                    </p>
+                    <div class="app-metadata-list">
+                        <div class="meta-item">
+                            <span class="mono-meta">Android 8.0+</span>
+                            <span class="meta-lbl">Target OS</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="mono-meta">18 MB</span>
+                            <span class="meta-lbl">Install footprint</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="mono-meta">Under 100ms</span>
+                            <span class="meta-lbl">Input response</span>
+                        </div>
                     </div>
                     <div class="app-actions">
-                        <a href="#" class="btn btn-primary" id="download-thisorthat">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M3.18 23.76c.31.17.66.24 1.01.18l13.85-7.96-2.99-2.99-11.87 10.77zM.35 1.15C.13 1.53 0 1.99 0 2.53v18.93c0 .54.13 1 .35 1.38l.08.07 10.61-10.61v-.26L.42 1.08.35 1.15zM20.09 10.27l-2.99-1.72-3.23 3.23 3.23 3.23 2.99-1.72c.85-.49.85-1.3 0-1.79l-.0-.03z" />
+                        <a href="https://play.google.com" target="_blank" rel="noopener" class="btn btn-primary" id="download-thisorthat">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
                             </svg>
-                            Get on Play Store
+                            Get on Google Play
                         </a>
-                        <a href="#" class="btn btn-outline">Learn More →</a>
+                        <a href="privacy-policy.html" class="btn btn-secondary">Review privacy policy</a>
                     </div>
                 </div>
-                <div class="app-featured-preview">
-                    <div class="phone-mockup">
-                        <div class="phone-screen">
-                            <div class="mock-header">
-                                <div class="mock-dot"></div>
+
+                <!-- Interactive Vote Demo -->
+                <div class="device-chassis">
+                    <div class="device-header">
+                        <span class="device-meta">APP / THIS-OR-THAT</span>
+                        <span class="device-meta">VOTE STREAM</span>
+                    </div>
+                    <div class="device-screen">
+                        <div class="screen-card-header">
+                            <span class="screen-pill">COMMUNITY CHOICE</span>
+                            <span class="mono-meta" style="color: var(--status-live);">● LIVE</span>
+                        </div>
+                        <div class="debate-box">
+                            <div class="debate-option option-active">
+                                <div class="option-meta">
+                                    <span class="option-name">Mechanical Keyboards</span>
+                                    <span class="option-stat">Clicky switches</span>
+                                </div>
+                                <span class="option-pct">78%</span>
                             </div>
-                            <div class="mock-option top-option">
-                                <span>🔥 Coffee</span>
-                                <span class="pct">63%</span>
-                            </div>
-                            <div class="mock-or">OR</div>
-                            <div class="mock-option bot-option">
-                                <span>☕ Tea</span>
-                                <span class="pct">37%</span>
+                            <div class="debate-option">
+                                <div class="option-meta">
+                                    <span class="option-name">Membrane Keyboards</span>
+                                    <span class="option-stat">Silent travel</span>
+                                </div>
+                                <span class="option-pct">22%</span>
                             </div>
                         </div>
                     </div>
-                    <div class="phone-glow"></div>
+                    <div class="device-footer">
+                        <span class="device-meta">VERIFIED PLAYERS</span>
+                        <span class="device-meta">LATENCY 42MS</span>
+                    </div>
                 </div>
             </div>
 
             <!-- Other Apps Grid -->
             <div class="apps-grid">
-
-                <div class="app-card" id="vibecheck">
-                    <div class="app-card-inner">
-                        <div class="app-icon" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">🎵</div>
-                        <div class="app-card-content">
-                            <h4>VibeCheck</h4>
-                            <p>AI-powered mood matching for your Spotify playlists. Find your sound in seconds.</p>
-                            <div class="app-tags small">
-                                <span class="tag">Music</span>
-                                <span class="tag">AI</span>
+                <div class="app-secondary-card" id="vibecheck">
+                    <div>
+                        <div class="app-secondary-header">
+                            <div class="app-icon-small">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
                             </div>
+                            <span class="status-badge dev">In development</span>
                         </div>
-                        <div class="app-status coming-soon">Coming Soon</div>
+                        <h4>VibeCheck</h4>
+                        <p>Tempo and harmonic mood analyzer for audio playlists. Matches tracks to your current physical focus without manual curation.</p>
+                    </div>
+                    <div class="app-secondary-footer">
+                        <span class="mono-meta" style="color: var(--text-muted);">AUDIO / DSP</span>
+                        <span class="mono-meta" style="color: var(--text-secondary);">Q3 2026</span>
                     </div>
                 </div>
 
-                <div class="app-card" id="stacks">
-                    <div class="app-card-inner">
-                        <div class="app-icon" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">📚</div>
-                        <div class="app-card-content">
-                            <h4>Stacks</h4>
-                            <p>Visual project management for creative rebels. Ditch the lists, use the stacks.</p>
-                            <div class="app-tags small">
-                                <span class="tag">Productivity</span>
-                                <span class="tag">Design</span>
+                <div class="app-secondary-card" id="stacks">
+                    <div>
+                        <div class="app-secondary-header">
+                            <div class="app-icon-small">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m2 17 10 5 10-5"></path>
+                                    <path d="m2 12 10 5 10-5"></path>
+                                    <path d="m12 2 10 5-10 5-10-5Z"></path>
+                                </svg>
                             </div>
+                            <span class="status-badge dev">In development</span>
                         </div>
-                        <div class="app-status coming-soon">Coming Soon</div>
+                        <h4>Stacks</h4>
+                        <p>Direct spatial canvas for organizing creative asset decks and mood references on touchscreens without nested folders.</p>
+                    </div>
+                    <div class="app-secondary-footer">
+                        <span class="mono-meta" style="color: var(--text-muted);">UTILITY / PRODUCTIVITY</span>
+                        <span class="mono-meta" style="color: var(--text-secondary);">Q4 2026</span>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- STUDIO SECTION -->
+    <!-- STUDIO / HOW WE BUILD -->
     <section class="studio-section" id="studio">
         <div class="container">
-            <div class="studio-inner">
-                <div class="glow glow-3"></div>
-                <div class="section-header left-align">
-                    <span class="section-tag">How We Build</span>
-                    <h2>Built Different,<br>On Purpose.</h2>
+            <div class="section-header left-align">
+                <span class="section-tag">ENGINEERING DISCIPLINE</span>
+                <h2>How We Build</h2>
+                <p>We build software with the mindset of physical product engineering: tactile, responsive, and stripped of unneeded baggage.</p>
+            </div>
+            <div class="studio-grid">
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polyline>
+                        </svg>
+                    </div>
+                    <h4>Sub-200ms latency</h4>
+                    <p>Every tap renders feedback immediately. We profile frame budgets strictly so interactions feel mechanical and instant.</p>
                 </div>
-                <div class="studio-pillars">
-                    <div class="pillar">
-                        <div class="pillar-icon">⚡</div>
-                        <h4>Speed First</h4>
-                        <p>Every screen loads in under 200ms. We shave milliseconds so you don't have to wait.</p>
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                            <path d="M3 9h18"></path>
+                            <path d="M9 21V9"></path>
+                        </svg>
                     </div>
-                    <div class="pillar">
-                        <div class="pillar-icon">🎨</div>
-                        <h4>Design Obsessed</h4>
-                        <p>Beautiful by default. We don't ship ugly. Every pixel is intentional.</p>
+                    <h4>Tactile interfaces</h4>
+                    <p>Designed around thumb reach and single-handed gameplay. Clear visual weight, calibrated haptics, and zero decorative fluff.</p>
+                </div>
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                        </svg>
                     </div>
-                    <div class="pillar">
-                        <div class="pillar-icon">🔒</div>
-                        <h4>Privacy Serious</h4>
-                        <p>Your data is yours. We don't sell it, share it, or look at it.</p>
+                    <h4>Zero tracking overhead</h4>
+                    <p>We do not bundle predatory analytics or sell personal device identifiers. The app functions without tracking you across the web.</p>
+                </div>
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
                     </div>
-                    <div class="pillar">
-                        <div class="pillar-icon">🤝</div>
-                        <h4>Community Driven</h4>
-                        <p>Built with feedback from real users from day one. Not in a vacuum.</p>
-                    </div>
+                    <h4>Community playtests</h4>
+                    <p>Builds go through rapid test rounds with real mobile players. Mechanics that do not spark engagement get cut quickly.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CAREERS SECTION -->
+    <!-- CAREERS / COLLABORATION -->
     <section class="careers-section" id="careers">
         <div class="container">
-            <div class="careers-inner">
-                <div class="section-header">
-                    <span class="section-tag">Join The Crew</span>
-                    <h2>Got an Idea?</h2>
-                    <p>We're always looking for the next hit. If you're a builder, a designer, or just someone with a
-                        fire idea — let's talk. We're a small team that punches above our weight.</p>
+            <div class="careers-card">
+                <div class="careers-info">
+                    <span class="section-tag">COLLABORATION</span>
+                    <h3>Work With BroRocks</h3>
+                    <p>
+                        We are an agile independent studio. If you are an Android engineer, shader artist, or game designer who values concise, polished tools, reach out directly.
+                    </p>
+                    <a href="mailto:contact@brorocks.com" class="btn btn-primary" id="contact-email">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        contact@brorocks.com
+                    </a>
                 </div>
-                <div class="contact-card">
-                    <div class="contact-card-left">
-                        <h4>Drop us a line</h4>
-                        <p>No fluff, no recruiters, just real conversations about building things people love.</p>
-                        <a href="mailto:contact@brorocks.com" class="btn btn-primary"
-                            id="contact-email">contact@brorocks.com</a>
+                <div class="roles-list">
+                    <div class="role-row">
+                        <span class="role-title">Android / Kotlin Developer</span>
+                        <span class="status-badge dev">Open Project</span>
                     </div>
-                    <div class="contact-card-right">
-                        <div class="open-role">
-                            <span class="role-dot"></span>
-                            <span>Android Developer</span>
-                            <span class="role-tag">Open</span>
-                        </div>
-                        <div class="open-role">
-                            <span class="role-dot"></span>
-                            <span>UI/UX Designer</span>
-                            <span class="role-tag">Open</span>
-                        </div>
-                        <div class="open-role">
-                            <span class="role-dot"></span>
-                            <span>Growth Marketer</span>
-                            <span class="role-tag">Open</span>
-                        </div>
+                    <div class="role-row">
+                        <span class="role-title">UI & Interaction Designer</span>
+                        <span class="status-badge dev">Open Project</span>
+                    </div>
+                    <div class="role-row">
+                        <span class="role-title">Game Mechanic Prototype Tester</span>
+                        <span class="status-badge dev">Playtest Pool</span>
                     </div>
                 </div>
             </div>
@@ -243,41 +353,34 @@
     <!-- ABOUT SECTION -->
     <section class="about-section" id="about">
         <div class="container">
-            <div class="about-inner">
-                <div class="section-header left-align">
-                    <span class="section-tag">Our Story</span>
-                    <h2>BroRocks is a tiny studio<br>with big energy.</h2>
+            <div class="about-grid">
+                <div class="about-intro">
+                    <span class="section-tag">STUDIO ORIGIN</span>
+                    <h2>Focused mobile craft.</h2>
+                    <p>
+                        Too many modern mobile apps are cluttered with subscriptions, intrusive interstitials, and slow web wrappers. BroRocks builds native experiences with tactile controls and clean loops.
+                    </p>
                 </div>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p>We started because we were tired of apps that felt like chores. Apps that were slow, ugly,
-                            and didn't respect your time. So we decided to build the opposite.</p>
-                        <p>BroRocks is built on the principle that great software should be a <strong>joy to
-                                use</strong>. Not just functional — genuinely fun, beautiful, and addictive in the best
-                            way.</p>
-                        <p>Every app we ship is something we'd use ourselves, obsessively. That's our bar.</p>
+                <div class="principles-list">
+                    <div class="principle-item">
+                        <span class="principle-num">01</span>
+                        <div>
+                            <h4>Iterate in rapid sprints</h4>
+                            <p>We prototype directly on physical hardware and deploy early to validate mechanic appeal with players.</p>
+                        </div>
                     </div>
-                    <div class="about-values">
-                        <div class="value-item">
-                            <span class="value-num">01</span>
-                            <div>
-                                <h5>Move Fast</h5>
-                                <p>We ship, iterate, and improve in public.</p>
-                            </div>
+                    <div class="principle-item">
+                        <span class="principle-num">02</span>
+                        <div>
+                            <h4>Keep controls physical</h4>
+                            <p>Every button, slider, and swipe has distinct visual feedback and clear tactile boundaries.</p>
                         </div>
-                        <div class="value-item">
-                            <span class="value-num">02</span>
-                            <div>
-                                <h5>Stay Real</h5>
-                                <p>No corporate speak. Just honest products.</p>
-                            </div>
-                        </div>
-                        <div class="value-item">
-                            <span class="value-num">03</span>
-                            <div>
-                                <h5>Build for People</h5>
-                                <p>Not for metrics, not for VCs. For actual humans.</p>
-                            </div>
+                    </div>
+                    <div class="principle-item">
+                        <span class="principle-num">03</span>
+                        <div>
+                            <h4>Respect user autonomy</h4>
+                            <p>Clear permission requests, transparent data policies, and simple account deletion flows.</p>
                         </div>
                     </div>
                 </div>
@@ -288,42 +391,45 @@
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-inner">
+            <div class="footer-top">
                 <div class="footer-brand">
-                    <a href="#" class="logo">Bro<span>Rocks</span></a>
-                    <p>Built for the Neon Pulse. © 2026 BroRocks.</p>
-                    <p class="footer-tagline">Apps That Hit Different.</p>
+                    <a href="#" class="logo">
+                        <div class="logo-mark">B</div>
+                        BroRocks
+                    </a>
+                    <p>Independent mobile software studio. Focused games, clean interfaces, and zero bloat.</p>
                 </div>
-                <div class="footer-links">
-                    <div class="footer-col">
-                        <h6>Apps</h6>
+                <div class="footer-nav">
+                    <div class="footer-column">
+                        <h5>Catalog</h5>
                         <a href="#thisorthat">This Or That</a>
                         <a href="#vibecheck">VibeCheck</a>
                         <a href="#stacks">Stacks</a>
                     </div>
-                    <div class="footer-col">
-                        <h6>Company</h6>
-                        <a href="#studio">Studio</a>
-                        <a href="#careers">Careers</a>
+                    <div class="footer-column">
+                        <h5>Studio</h5>
+                        <a href="#studio">Engineering</a>
+                        <a href="#careers">Collaboration</a>
                         <a href="#about">About</a>
                     </div>
-                    <div class="footer-col">
-                        <h6>Social</h6>
+                    <div class="footer-column">
+                        <h5>Network</h5>
                         <a href="https://twitter.com" target="_blank" rel="noopener">Twitter / X</a>
-                        <a href="https://discord.com" target="_blank" rel="noopener">Discord</a>
                         <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://discord.com" target="_blank" rel="noopener">Discord</a>
                     </div>
-                    <div class="footer-col">
-                        <h6>Legal</h6>
+                    <div class="footer-column">
+                        <h5>Legal & Safety</h5>
                         <a href="privacy-policy.html">Privacy Policy</a>
-                        <a href="terms.html">Terms of Use</a>
-                        <a href="delete-request/">Data Deletion Request</a>
-                        <a href="child-safety/">Child Safety Standards</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="delete-request/">Data Deletion</a>
+                        <a href="child-safety/">Child Safety</a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>Made with 🔥 by BroRocks</span>
+                <span>© 2026 BroRocks Studio. All rights reserved.</span>
+                <span class="mono-meta">BUILD // PRODUCTION-2026.03</span>
             </div>
         </div>
     </footer>

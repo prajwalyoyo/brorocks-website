@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Deletion Request | BroRocks</title>
+    <title>Data Deletion Request — BroRocks Studio</title>
     <meta name="description"
         content="Submit a BroRocks account and data deletion request even if you have uninstalled the app.">
     <link rel="icon" href="../favicon.ico" sizes="any">
@@ -12,144 +12,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <style>
-        .delete-page {
-            min-height: 100vh;
-            padding: 140px 24px 80px;
-        }
-
-        .delete-container {
-            max-width: 860px;
-            margin: 0 auto;
-        }
-
-        .delete-header {
-            margin-bottom: 40px;
-        }
-
-        .delete-header h1 {
-            font-family: var(--font-alt);
-            font-size: clamp(2rem, 4vw, 2.7rem);
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            margin-bottom: 12px;
-        }
-
-        .delete-meta {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            line-height: 1.7;
-        }
-
-        .delete-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 24px;
-        }
-
-        .delete-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 28px;
-        }
-
-        .delete-card h2 {
-            font-family: var(--font-alt);
-            font-size: 1.2rem;
-            margin-bottom: 14px;
-            color: var(--accent);
-        }
-
-        .delete-card p,
-        .delete-card li {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            line-height: 1.75;
-        }
-
-        .delete-card ul {
-            padding-left: 22px;
-            margin: 10px 0 0;
-        }
-
-        .delete-form {
-            display: grid;
-            gap: 16px;
-        }
-
-        .field-row {
+        .form-grid-2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 12px;
+            gap: 16px;
         }
-
-        label {
-            display: block;
-            font-size: 0.84rem;
-            color: var(--text-muted);
-            margin-bottom: 6px;
-            letter-spacing: 0.01em;
-        }
-
-        input,
-        textarea {
-            width: 100%;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            background: var(--bg2);
-            color: var(--text);
-            padding: 12px 14px;
-            font-family: var(--font-main);
-            font-size: 0.94rem;
-        }
-
-        textarea {
-            min-height: 120px;
-            resize: vertical;
-        }
-
-        input:focus,
-        textarea:focus {
-            outline: none;
-            border-color: rgba(255, 107, 53, 0.65);
-            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.15);
-        }
-
-        .help-text {
-            color: var(--text-muted);
-            font-size: 0.84rem;
-            line-height: 1.6;
-        }
-
-        .mailto-link {
-            color: var(--accent);
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            margin-bottom: 32px;
-            transition: color 0.2s;
-        }
-
-        .back-link:hover {
-            color: var(--accent);
-        }
-
-        @media (max-width: 768px) {
-            .field-row {
+        @media (max-width: 640px) {
+            .form-grid-2 {
                 grid-template-columns: 1fr;
-            }
-
-            .delete-card {
-                padding: 22px;
             }
         }
     </style>
@@ -158,76 +32,92 @@
 <body>
     <nav class="navbar scrolled">
         <div class="nav-container">
-            <a href="../index.html" class="logo">Bro<span>Rocks</span></a>
+            <a href="../index.html" class="logo">
+                <div class="logo-mark">B</div>
+                BroRocks
+                <span class="nav-meta-tag">ACCOUNT SUPPORT</span>
+            </a>
+            <a href="../index.html" class="btn btn-secondary btn-sm">Return to studio</a>
         </div>
     </nav>
 
-    <main class="delete-page">
-        <div class="delete-container">
-            <a href="../index.html" class="back-link">← Back to BroRocks</a>
+    <main class="subpage">
+        <div class="subpage-container">
+            <a href="../index.html" class="back-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to BroRocks
+            </a>
 
-            <div class="delete-header">
-                <span class="section-tag">Account Support</span>
+            <header class="subpage-header">
+                <span class="section-tag">DATA PRIVACY RIGHTS</span>
                 <h1>Data Deletion Request</h1>
-                <p class="delete-meta">Use this page to request deletion of your BroRocks app account and associated
-                    personal data, even if you already uninstalled the app.</p>
-            </div>
+                <p class="subpage-meta">AUTOMATED FORM & VERIFICATION PROCESS</p>
+            </header>
 
-            <div class="delete-grid">
-                <section class="delete-card">
-                    <h2>How this works</h2>
+            <div class="subpage-body">
+                <section class="subpage-card">
+                    <h2>How Deletion Works</h2>
                     <ul>
-                        <li>Submit the form below, or email us directly at <a class="mailto-link"
-                                href="mailto:contact@brorocks.com">contact@brorocks.com</a>.</li>
-                        <li>Include your account email and username so we can locate your data.</li>
-                        <li>We may ask for a quick ownership verification before deleting account data.</li>
-                        <li>Deletion requests are processed within 30 days.</li>
+                        <li>Submit the form below, or send an email directly to <a href="mailto:contact@brorocks.com">contact@brorocks.com</a>.</li>
+                        <li>Provide your registered account email and username so we can locate your database profile.</li>
+                        <li>A confirmation email is sent before permanent deletion is executed.</li>
+                        <li>All user records, submitted polls, and telemetry links are purged within 30 days.</li>
                     </ul>
                 </section>
 
-                <section class="delete-card">
-                    <h2>What gets deleted</h2>
+                <section class="subpage-card">
+                    <h2>What Records Are Deleted</h2>
                     <ul>
-                        <li>Account profile information (email, username, avatar).</li>
-                        <li>User-generated content tied to your account where deletion is supported.</li>
-                        <li>App activity data associated with your account.</li>
+                        <li>User profile credentials (email, username, avatar reference)</li>
+                        <li>Community voting logs and poll submissions associated with your user ID</li>
+                        <li>Telemetry events and session history</li>
                     </ul>
-                    <p style="margin-top: 12px;">Some records may be retained when required for security, fraud
-                        prevention, legal compliance, or dispute resolution.</p>
+                    <p style="margin-top: 14px; font-size: 13.5px; color: var(--text-muted);">
+                        Certain financial dispute or fraud prevention logs may be retained if strictly required by regulatory authorities.
+                    </p>
                 </section>
 
-                <section class="delete-card">
+                <section class="subpage-card">
                     <h2>Submit Request</h2>
-                    <form id="deletion-form" class="delete-form">
-                        <div class="field-row">
-                            <div>
+                    <form id="deletion-form">
+                        <div class="form-grid-2">
+                            <div class="field-group">
                                 <label for="fullName">Full Name</label>
-                                <input id="fullName" name="fullName" type="text" autocomplete="name">
+                                <input id="fullName" class="input-text" name="fullName" type="text" autocomplete="name" placeholder="Alex Morgan">
                             </div>
-                            <div>
-                                <label for="email">Account Email <span aria-hidden="true">*</span></label>
-                                <input id="email" name="email" type="email" required autocomplete="email">
-                            </div>
-                        </div>
-                        <div class="field-row">
-                            <div>
-                                <label for="username">Username (if any)</label>
-                                <input id="username" name="username" type="text">
-                            </div>
-                            <div>
-                                <label for="appName">App Name <span aria-hidden="true">*</span></label>
-                                <input id="appName" name="appName" type="text" required value="This Or That">
+                            <div class="field-group">
+                                <label for="email">Account Email <span style="color: var(--accent);">*</span></label>
+                                <input id="email" class="input-text" name="email" type="email" required autocomplete="email" placeholder="alex@example.com">
                             </div>
                         </div>
-                        <div>
-                            <label for="details">Additional Details</label>
-                            <textarea id="details" name="details"
-                                placeholder="Optional: add account ID, approximate sign-up date, or anything that helps us find your account faster."></textarea>
+
+                        <div class="form-grid-2">
+                            <div class="field-group">
+                                <label for="username">Username (if known)</label>
+                                <input id="username" class="input-text" name="username" type="text" placeholder="alex26">
+                            </div>
+                            <div class="field-group">
+                                <label for="appName">App Name <span style="color: var(--accent);">*</span></label>
+                                <input id="appName" class="input-text" name="appName" type="text" required value="This Or That">
+                            </div>
                         </div>
-                        <button type="submit" class="btn btn-primary">Create Email Request</button>
-                        <p class="help-text">Submitting opens your default email app with a prefilled deletion request.
-                            If it does not open, email us at <a class="mailto-link"
-                                href="mailto:contact@brorocks.com">contact@brorocks.com</a>.</p>
+
+                        <div class="field-group">
+                            <label for="details">Additional Notes</label>
+                            <textarea id="details" class="textarea-input" name="details"
+                                placeholder="Optional: Include approximate account creation date or relevant details to help verify ownership."></textarea>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <button type="submit" class="btn btn-primary">Generate Email Request</button>
+                        </div>
+
+                        <p style="margin-top: 14px; font-size: 13px; color: var(--text-muted);">
+                            Clicking generates a prefilled email in your client. If your client does not open automatically, copy the details to <a href="mailto:contact@brorocks.com">contact@brorocks.com</a>.
+                        </p>
                     </form>
                 </section>
             </div>
@@ -236,9 +126,9 @@
 
     <footer class="footer">
         <div class="container">
-            <div class="footer-bottom" style="border-top: none; padding-top: 0;">
-                <span>© 2026 BroRocks. <a href="../privacy-policy.html" style="color: var(--accent);">Privacy
-                        Policy</a> &nbsp;|&nbsp; <a href="../terms.html" style="color: var(--accent);">Terms</a></span>
+            <div class="footer-bottom">
+                <span>© 2026 BroRocks Studio.</span>
+                <span class="mono-meta"><a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms.html">Terms</a> · <a href="../child-safety/">Child Safety</a></span>
             </div>
         </div>
     </footer>
